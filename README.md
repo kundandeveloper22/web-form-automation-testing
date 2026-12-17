@@ -1,1 +1,1 @@
-# web-form-automation-testing
+# ecommerce-testing-sprint2
