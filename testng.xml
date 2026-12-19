@@ -1,11 +1,13 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="ECommerce Suite">
-    <test name="Sprint2 Tests">
+<suite name="Selenium TestNG Suite">
+    <test name="Web Tests">
         <classes>
-            <class name="com.ecommerce.RegistrationTest"/>
-            <class name="com.ecommerce.LoginTest"/>
-            <class name="com.ecommerce.ProductTest"/>
-            <class name="com.ecommerce.LogoutTest"/>
+            <class name="com.demo.testing.TextAndButtonTest"/>
+            <class name="com.demo.testing.CheckboxTest"/>
+            <class name="com.demo.testing.KeysTest"/>
+            <class name="com.demo.testing.NavigationTest"/>
+            <class name="com.demo.testing.ManageTest"/>
+            <class name="com.demo.testing.WindowsTest"/>
         </classes>
     </test>
 </suite>
